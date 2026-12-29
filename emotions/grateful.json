@@ -1,0 +1,48 @@
+
+{
+  "name": "proud",
+  "kind": "emotion",
+  "description": "Stands upright and tall, bends its back and bows its head, like saying thank you ",
+  "led": {
+    "color": "yellow"
+  },
+  "steps": [
+    {
+      "pose": {
+        "shoulder": 12,
+        "elbow": -8,
+        "wrist": -12,
+        "head_yaw": 0
+      },
+      "time": 0.6,
+      "ease": "out"
+    },
+    {
+      "pose": {
+        "shoulder": 28,
+        "elbow": 4,
+        "wrist": 20,
+        "head_yaw": 0
+      },
+      "time": 1.0,
+      "ease": "out"
+    },
+    {
+      "pose": {
+        "shoulder": 30,
+        "elbow": 0,
+        "wrist": 28,
+        "head_yaw": 0
+      },
+      "time": 0.8,
+      "ease": "out"
+    },
+    {
+      "wait": 2.0
+    },
+    {
+      "home": true,
+      "time": 1.2
+    }
+  ]
+}

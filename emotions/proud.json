@@ -1,0 +1,38 @@
+
+{
+  "name": "proud",
+  "kind": "emotion",
+  "description": "Extends its body upright, raises its lamp face towards the sky, and holds a confident pose.",
+  "led": {
+    "color": "yellow"
+  },
+  "steps": [
+    {
+      "pose": {
+        "shoulder": 12,
+        "elbow": -8,
+        "wrist": -12,
+        "head_yaw": 0
+      },
+      "time": 0.6,
+      "ease": "out"
+    },
+    {
+      "pose": {
+        "shoulder": 30,
+        "elbow": 0,
+        "wrist": -28,
+        "head_yaw": 0
+      },
+      "time": 1.2,
+      "ease": "out"
+    },
+    {
+      "wait": 2.0
+    },
+    {
+      "home": true,
+      "time": 1.2
+    }
+  ]
+}
